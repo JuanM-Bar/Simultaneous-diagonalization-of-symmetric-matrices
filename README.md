@@ -6,6 +6,7 @@ in quadratically constrained quadratic programming_.
 <p align="center">
 <img src="Algoritmo1.png" width="400">
 </p>
+
  **Considerations**:
  - This code _Algorithm 1_ only uses default library functions for things like calculating matrix inverses, spectral decomposition, solving matrix equations, etc. The numerical error and limitations would be smaller if numerical methods were used for the operations the algorithm employs.
  
